@@ -2,7 +2,7 @@
   "manifest_version": 3,
   "name": "Antigram",
   "version": "1.0",
-  "description": "Keeps Instagram focused. Forces your feed to Following-only, blocks Reels, and strips the Reels nav button so the algorithm stays out of your way.",
+  "description": "Keeps Instagram focused by showing only following posts and blocking reels.",
   "permissions": ["tabs"],
   "host_permissions": ["https://www.instagram.com/*"],
   "content_scripts": [
